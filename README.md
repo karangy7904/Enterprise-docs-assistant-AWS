@@ -1,6 +1,16 @@
 # Enterprise Documentation Q&A Assistant — AWS Edition
 
-A complete learning/prototype project for the HCLTech Future Ready AI Engineer use case. It includes a Gradio web UI, FastAPI endpoints, external-source ingestion, S3 raw storage, Amazon Bedrock embeddings and generation, Amazon OpenSearch Serverless vector retrieval, LangGraph RAG orchestration, citations, fallback behaviour, an MCP search tool, and a small retrieval-evaluation harness.
+[![Deploy to AWS EC2](https://github.com/karangy7904/Enterprise-docs-assistant-AWS/actions/workflows/deploy.yml/badge.svg)](https://github.com/karangy7904/Enterprise-docs-assistant-AWS/actions/workflows/deploy.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-AWS%20EC2-orange?style=flat&logo=amazon-aws)](http://32.236.81.253)
+[![Evaluation Report](https://img.shields.io/badge/Evaluation-Report-green?style=flat&logo=markdown)](./EVALUATION_REPORT.md)
+[![Recall@6](https://img.shields.io/badge/Recall%406-100%25-brightgreen)](./evaluation/retrieval_metrics.json)
+[![MRR](https://img.shields.io/badge/MRR-0.858-blue)](./evaluation/retrieval_metrics.json)
+
+A complete production-ready prototype developed for the **HCLTech Future Ready AI Engineer Hackathon**. It features a modern Gradio web interface, FastAPI REST endpoints, multi-format document ingestion, Amazon S3 raw archive, Amazon Bedrock embeddings (`amazon.titan-embed-text-v2:0`), Amazon OpenSearch Serverless (AOSS) vector retrieval, LangGraph agentic RAG orchestration with citation validation, session isolation, automated CI/CD to AWS EC2, and a comprehensive evaluation benchmark.
+
+- **Live EC2 Deployment:** [http://32.236.81.253](http://32.236.81.253) (or HTTPS [https://32.236.81.253](https://32.236.81.253))
+- **Detailed Evaluation Report:** See [EVALUATION_REPORT.md](./EVALUATION_REPORT.md) for full benchmark results (Recall@6 = 100%, MRR = 0.858), latency measurements, and the 5 demonstration case studies.
+- **Session-Isolated Architecture:** Each user session maintains private vector indexes (`metadata.session_id`) with automatic ephemeral teardown upon session exit.
 
 > **Knowledge-source boundary:** the hackathon brief limits the assistant's knowledge collection to supplied PDF, HTML, Markdown and TXT documents and their permitted content. The external URL/RSS/API/sitemap connectors in this project are for sources you are explicitly authorized to collect and use. Do not crawl private, authenticated, restricted, or disallowed sites. Respect each source's terms, robots rules, rate limits and copyright.
 

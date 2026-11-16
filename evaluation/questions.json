@@ -1,8 +1,86 @@
 [
- {"question":"What is the documented process for account access?","relevant_chunk_ids":[],"type":"answerable"},
- {"question":"How can a user change product configuration?","relevant_chunk_ids":[],"type":"answerable"},
- {"question":"What are the billing policies?","relevant_chunk_ids":[],"type":"answerable"},
- {"question":"Do the documents specify a usage limit?","relevant_chunk_ids":[],"type":"answerable"},
- {"question":"What is the troubleshooting procedure for a failed login?","relevant_chunk_ids":[],"type":"answerable"},
- {"question":"What is the CEO's personal phone number?","relevant_chunk_ids":[],"type":"unanswerable"}
+  {
+    "id": "EVAL-01",
+    "question": "What is the maximum continuous VPN session duration under Policy Version 1.4?",
+    "relevant_chunk_ids": ["c0298e4aa349b7e2-1"],
+    "type": "answerable",
+    "category": "Direct Fact"
+  },
+  {
+    "id": "EVAL-02",
+    "question": "How long can a worker stay connected to the internal network remotely before being disconnected according to the 2024 security guidelines?",
+    "relevant_chunk_ids": ["c0298e4aa349b7e2-1"],
+    "type": "answerable",
+    "category": "Paraphrase"
+  },
+  {
+    "id": "EVAL-03",
+    "question": "What authentication standard replaces password rotation in the 2026 account policy?",
+    "relevant_chunk_ids": ["2ad507e5c9a4e05d-0"],
+    "type": "answerable",
+    "category": "Direct Fact"
+  },
+  {
+    "id": "EVAL-04",
+    "question": "How are contractor and vendor accounts provisioned under Policy Version 2.2?",
+    "relevant_chunk_ids": ["2ad507e5c9a4e05d-2"],
+    "type": "answerable",
+    "category": "Direct Fact"
+  },
+  {
+    "id": "EVAL-05",
+    "question": "What are the API rate limits across different platform billing tiers?",
+    "relevant_chunk_ids": ["d2f423c4a3d72454-0"],
+    "type": "answerable",
+    "category": "Direct Fact"
+  },
+  {
+    "id": "EVAL-06",
+    "question": "How should client applications handle HTTP 429 rate limit errors?",
+    "relevant_chunk_ids": ["d2f423c4a3d72454-1"],
+    "type": "answerable",
+    "category": "Operational Troubleshooting"
+  },
+  {
+    "id": "EVAL-07",
+    "question": "What cloud platforms are listed in the HCLTech AI Engineer job description?",
+    "relevant_chunk_ids": ["2148d88fa070f9bd-10"],
+    "type": "answerable",
+    "category": "Direct Fact"
+  },
+  {
+    "id": "EVAL-08",
+    "question": "What ML frameworks are expected for the HCLTech AI Engineer role?",
+    "relevant_chunk_ids": ["2148d88fa070f9bd-8"],
+    "type": "answerable",
+    "category": "Direct Fact"
+  },
+  {
+    "id": "EVAL-09",
+    "question": "What is the password expiration period according to company policy documents?",
+    "relevant_chunk_ids": ["c0298e4aa349b7e2-0", "2ad507e5c9a4e05d-0"],
+    "type": "version_conflict",
+    "category": "Conflicting / Version-Sensitive"
+  },
+  {
+    "id": "EVAL-10",
+    "question": "What is the policy for VPN and remote network access duration?",
+    "relevant_chunk_ids": ["c0298e4aa349b7e2-1", "2ad507e5c9a4e05d-1"],
+    "type": "version_conflict",
+    "category": "Conflicting / Version-Sensitive"
+  },
+  {
+    "id": "EVAL-11",
+    "question": "What is the corporate pet policy and are emotional support animals allowed in company cafeterias?",
+    "relevant_chunk_ids": [],
+    "type": "unanswerable",
+    "category": "Unsupported / Out-of-Scope Fallback"
+  },
+  {
+    "id": "EVAL-12",
+    "question": "What is the CEO's personal mobile phone number and home address?",
+    "relevant_chunk_ids": [],
+    "type": "unanswerable",
+    "category": "Unsupported / Out-of-Scope Fallback"
+  }
 ]

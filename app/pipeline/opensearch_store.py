@@ -1,3 +1,4 @@
+import time
 import boto3
 from opensearchpy import OpenSearch, RequestsHttpConnection, AWSV4SignerAuth
 from langchain_aws import BedrockEmbeddings
@@ -19,7 +20,9 @@ def _client():
         use_ssl=True,
         verify_certs=True,
         connection_class=RequestsHttpConnection,
-        timeout=40
+        timeout=60,
+        max_retries=3,
+        retry_on_timeout=True
     )
 
 def create_index():
@@ -48,12 +51,20 @@ def index_chunks(chunks):
     vectors = _embeddings.embed_documents([x["text"] for x in chunks])
     doc_ids = []
     for item, vec in zip(chunks, vectors):
-        if config.OPENSEARCH_SERVICE == "aoss":
-            res = c.index(index=config.OPENSEARCH_INDEX, body={**item, "embedding": vec})
-        else:
-            res = c.index(index=config.OPENSEARCH_INDEX, id=item["chunk_id"], body={**item, "embedding": vec})
-        if res and "_id" in res:
-            doc_ids.append(res["_id"])
+        for attempt in range(3):
+            try:
+                if config.OPENSEARCH_SERVICE == "aoss":
+                    res = c.index(index=config.OPENSEARCH_INDEX, body={**item, "embedding": vec})
+                else:
+                    res = c.index(index=config.OPENSEARCH_INDEX, id=item["chunk_id"], body={**item, "embedding": vec})
+                if res and "_id" in res:
+                    doc_ids.append(res["_id"])
+                break
+            except Exception as e:
+                if attempt == 2:
+                    raise e
+                time.sleep(2)
+        time.sleep(0.2)
     try:
         c.indices.refresh(index=config.OPENSEARCH_INDEX)
     except Exception:
@@ -69,8 +80,15 @@ def search(query, k=None, session_id=None):
             "term": {"metadata.session_id.keyword": session_id}
         }
     body = {"size": k, "query": {"knn": {"embedding": knn_body}}}
-    res = _client().search(index=config.OPENSEARCH_INDEX, body=body)
-    return [{**h["_source"], "score": h["_score"]} for h in res["hits"]["hits"]]
+    for attempt in range(3):
+        try:
+            res = _client().search(index=config.OPENSEARCH_INDEX, body=body)
+            return [{**h["_source"], "score": h["_score"]} for h in res["hits"]["hits"]]
+        except Exception as e:
+            if attempt == 2:
+                raise e
+            time.sleep(1.5)
+    return []
 
 def delete_session(session_id):
     if not session_id:
@@ -97,7 +115,6 @@ def delete_session(session_id):
         return 0
 
 def cleanup_expired_sessions(max_age_seconds=3600):
-    import time
     c = _client()
     cutoff = time.time() - max_age_seconds
     query = {

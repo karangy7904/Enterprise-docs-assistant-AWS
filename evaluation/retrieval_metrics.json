@@ -1,0 +1,225 @@
+{
+  "benchmark_dataset": "evaluation/questions.json",
+  "session_id": "enterprise-corpus",
+  "k": 6,
+  "total_cases": 12,
+  "judged_answerable_cases": 10,
+  "unanswerable_fallback_cases": 2,
+  "recall_at_k": 1.0,
+  "mean_reciprocal_rank_mrr": 0.8583,
+  "avg_retrieval_latency_ms": 2591.18,
+  "detailed_results": [
+    {
+      "id": "EVAL-01",
+      "question": "What is the maximum continuous VPN session duration under Policy Version 1.4?",
+      "category": "Direct Fact",
+      "relevant_chunk_ids": [
+        "c0298e4aa349b7e2-1"
+      ],
+      "retrieved_chunk_ids": [
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-1",
+        "c0298e4aa349b7e2-0",
+        "c0298e4aa349b7e2-0",
+        "2ad507e5c9a4e05d-0",
+        "d2f423c4a3d72454-0"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 3795.67,
+      "top_score": 0.8594
+    },
+    {
+      "id": "EVAL-02",
+      "question": "How long can a worker stay connected to the internal network remotely before being disconnected according to the 2024 security guidelines?",
+      "category": "Paraphrase",
+      "relevant_chunk_ids": [
+        "c0298e4aa349b7e2-1"
+      ],
+      "retrieved_chunk_ids": [
+        "c0298e4aa349b7e2-1",
+        "c0298e4aa349b7e2-0",
+        "c0298e4aa349b7e2-0",
+        "2ad507e5c9a4e05d-0",
+        "2ad507e5c9a4e05d-1",
+        "2ad507e5c9a4e05d-2"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 2451.99,
+      "top_score": 0.733
+    },
+    {
+      "id": "EVAL-03",
+      "question": "What authentication standard replaces password rotation in the 2026 account policy?",
+      "category": "Direct Fact",
+      "relevant_chunk_ids": [
+        "2ad507e5c9a4e05d-0"
+      ],
+      "retrieved_chunk_ids": [
+        "2ad507e5c9a4e05d-0",
+        "c0298e4aa349b7e2-0",
+        "c0298e4aa349b7e2-0",
+        "2ad507e5c9a4e05d-1",
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-2"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 2442.81,
+      "top_score": 0.8442
+    },
+    {
+      "id": "EVAL-04",
+      "question": "How are contractor and vendor accounts provisioned under Policy Version 2.2?",
+      "category": "Direct Fact",
+      "relevant_chunk_ids": [
+        "2ad507e5c9a4e05d-2"
+      ],
+      "retrieved_chunk_ids": [
+        "2ad507e5c9a4e05d-2",
+        "c0298e4aa349b7e2-0",
+        "c0298e4aa349b7e2-0",
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-0",
+        "d2f423c4a3d72454-0"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 2392.49,
+      "top_score": 0.7209
+    },
+    {
+      "id": "EVAL-05",
+      "question": "What are the API rate limits across different platform billing tiers?",
+      "category": "Direct Fact",
+      "relevant_chunk_ids": [
+        "d2f423c4a3d72454-0"
+      ],
+      "retrieved_chunk_ids": [
+        "d2f423c4a3d72454-0",
+        "d2f423c4a3d72454-1",
+        "d2f423c4a3d72454-2",
+        "2ad507e5c9a4e05d-1",
+        "c0298e4aa349b7e2-1",
+        "2148d88fa070f9bd-6"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 2710.75,
+      "top_score": 0.8569
+    },
+    {
+      "id": "EVAL-06",
+      "question": "How should client applications handle HTTP 429 rate limit errors?",
+      "category": "Operational Troubleshooting",
+      "relevant_chunk_ids": [
+        "d2f423c4a3d72454-1"
+      ],
+      "retrieved_chunk_ids": [
+        "d2f423c4a3d72454-1",
+        "d2f423c4a3d72454-2",
+        "d2f423c4a3d72454-0",
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-1",
+        "2148d88fa070f9bd-11"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 2337.43,
+      "top_score": 0.7041
+    },
+    {
+      "id": "EVAL-07",
+      "question": "What cloud platforms are listed in the HCLTech AI Engineer job description?",
+      "category": "Direct Fact",
+      "relevant_chunk_ids": [
+        "2148d88fa070f9bd-10"
+      ],
+      "retrieved_chunk_ids": [
+        "2148d88fa070f9bd-3",
+        "2148d88fa070f9bd-0",
+        "2148d88fa070f9bd-4",
+        "2148d88fa070f9bd-10",
+        "2148d88fa070f9bd-1",
+        "2148d88fa070f9bd-7"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.25,
+      "first_match_rank": 4,
+      "latency_ms": 2401.35,
+      "top_score": 0.8218
+    },
+    {
+      "id": "EVAL-08",
+      "question": "What ML frameworks are expected for the HCLTech AI Engineer role?",
+      "category": "Direct Fact",
+      "relevant_chunk_ids": [
+        "2148d88fa070f9bd-8"
+      ],
+      "retrieved_chunk_ids": [
+        "2148d88fa070f9bd-3",
+        "2148d88fa070f9bd-4",
+        "2148d88fa070f9bd-8",
+        "2148d88fa070f9bd-7",
+        "2148d88fa070f9bd-9",
+        "2148d88fa070f9bd-0"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 0.333,
+      "first_match_rank": 3,
+      "latency_ms": 2396.11,
+      "top_score": 0.8293
+    },
+    {
+      "id": "EVAL-09",
+      "question": "What is the password expiration period according to company policy documents?",
+      "category": "Conflicting / Version-Sensitive",
+      "relevant_chunk_ids": [
+        "c0298e4aa349b7e2-0",
+        "2ad507e5c9a4e05d-0"
+      ],
+      "retrieved_chunk_ids": [
+        "c0298e4aa349b7e2-0",
+        "c0298e4aa349b7e2-0",
+        "2ad507e5c9a4e05d-0",
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-1",
+        "2ad507e5c9a4e05d-2"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 2596.31,
+      "top_score": 0.7958
+    },
+    {
+      "id": "EVAL-10",
+      "question": "What is the policy for VPN and remote network access duration?",
+      "category": "Conflicting / Version-Sensitive",
+      "relevant_chunk_ids": [
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-1"
+      ],
+      "retrieved_chunk_ids": [
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-1",
+        "c0298e4aa349b7e2-0",
+        "c0298e4aa349b7e2-0",
+        "2ad507e5c9a4e05d-0",
+        "d2f423c4a3d72454-2"
+      ],
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "first_match_rank": 1,
+      "latency_ms": 2386.87,
+      "top_score": 0.8439
+    }
+  ]
+}
