@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "web",
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "tags": ["python", "documentation"]
+    }
+  ]
+}
