@@ -65,7 +65,7 @@ A complete production-ready prototype developed for the **HCLTech Future Ready A
 | Parsing/chunking | pypdf, BeautifulSoup, LangChain text splitter | Extract and split searchable text |
 | Embeddings | Amazon Bedrock Titan Text Embeddings V2 | Convert chunks and questions into vectors |
 | Vector database | Amazon OpenSearch Serverless | Store vectors and retrieve relevant chunks |
-| LLM | Amazon Bedrock Nova Lite (default) | Generate evidence-grounded answers |
+| LLM | Amazon Bedrock Nova Pro (`amazon.nova-pro-v1:0`) | Generate evidence-grounded answers with advanced reasoning |
 | Orchestration | LangGraph | Retrieval, evidence threshold, generation and fallback |
 | Tool interface | MCP | Expose knowledge-base search as a tool |
 
@@ -135,7 +135,7 @@ For setup, an administrator may need to create the OpenSearch collection and its
 Default IDs in `.env.example`:
 
 ```env
-BEDROCK_CHAT_MODEL_ID=amazon.nova-lite-v1:0
+BEDROCK_CHAT_MODEL_ID=amazon.nova-pro-v1:0
 BEDROCK_EMBED_MODEL_ID=amazon.titan-embed-text-v2:0
 ```
 
@@ -212,7 +212,7 @@ Open `.env` and update these values:
 AWS_REGION=ap-south-1
 S3_BUCKET=your-unique-enterprise-docs-bucket
 S3_RAW_PREFIX=raw
-BEDROCK_CHAT_MODEL_ID=amazon.nova-lite-v1:0
+BEDROCK_CHAT_MODEL_ID=amazon.nova-pro-v1:0
 BEDROCK_EMBED_MODEL_ID=amazon.titan-embed-text-v2:0
 OPENSEARCH_URL=https://YOUR-COLLECTION-ENDPOINT.ap-south-1.aoss.amazonaws.com
 OPENSEARCH_INDEX=enterprise-docs

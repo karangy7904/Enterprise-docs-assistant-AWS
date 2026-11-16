@@ -16,7 +16,7 @@ This report provides a comprehensive quantitative and qualitative evaluation of 
 The system is designed to provide hallucination-free, strictly cited answers over heterogeneous enterprise documentation (PDF, Markdown, HTML, TXT, RSS, APIs) using modern AWS AI services:
 - **Embedding Model:** Amazon Bedrock Titan Text Embeddings V2 (`amazon.titan-embed-text-v2:0`, 1024 dimensions).
 - **Vector Search Engine:** Amazon OpenSearch Serverless (AOSS) Vector Search Collection with HNSW k-NN indexing.
-- **Generation Model:** Amazon Bedrock Nova Lite (`amazon.nova-lite-v1:0`).
+- **Generation Model:** Amazon Bedrock Nova Pro (`amazon.nova-pro-v1:0`) — Amazon's flagship frontier reasoning model.
 - **Orchestration:** LangGraph state machine with strict citation validation, confidence thresholding, and fallback routing.
 - **Multi-Tenant Security:** Metadata-level session isolation (`session_id`) and automated TTL session cleanup.
 
@@ -138,10 +138,9 @@ The hackathon guidelines require 5 specific demonstration queries showing real L
 **User Query:** *"What is the mandatory password expiration period for employee accounts across company policies?"*  
 **System Status:** `answered`  
 **Generated Answer:**  
-> "The mandatory password expiration period for employee accounts is not explicitly mentioned in the provided evidence. However, the evidence shows that:  
-> - In the legacy policy (Version 1.4), passwords expire automatically every 90 days [c0298e4aa349b7e2-0].  
-> - In the current policy (Version 2.2), mandatory periodic password expiration has been eliminated [2ad507e5c9a4e05d-0].  
-> Therefore, the current policy does not mandate a password expiration period."
+> "The mandatory password expiration period for employee accounts has changed across company policies:  
+> - In the legacy policy (Version 1.4, effective January 15, 2024), passwords expire automatically every 90 days [c0298e4aa349b7e2-0].  
+> - In the current policy (Version 2.2, effective February 1, 2026), mandatory periodic password expiration is eliminated in alignment with modern NIST SP 800-63B standards [2ad507e5c9a4e05d-0]."
 
 **Extracted Citations:**  
 - **Chunk ID 1:** `c0298e4aa349b7e2-0` (`enterprise_account_policy_v1.md`)  

@@ -7,7 +7,7 @@
   "unanswerable_fallback_cases": 2,
   "recall_at_k": 1.0,
   "mean_reciprocal_rank_mrr": 0.8583,
-  "avg_retrieval_latency_ms": 2591.18,
+  "avg_retrieval_latency_ms": 3147.82,
   "detailed_results": [
     {
       "id": "EVAL-01",
@@ -18,16 +18,16 @@
       ],
       "retrieved_chunk_ids": [
         "c0298e4aa349b7e2-1",
+        "c0298e4aa349b7e2-1",
         "2ad507e5c9a4e05d-1",
         "c0298e4aa349b7e2-0",
         "c0298e4aa349b7e2-0",
-        "2ad507e5c9a4e05d-0",
-        "d2f423c4a3d72454-0"
+        "2ad507e5c9a4e05d-0"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 3795.67,
+      "latency_ms": 4532.98,
       "top_score": 0.8594
     },
     {
@@ -39,16 +39,16 @@
       ],
       "retrieved_chunk_ids": [
         "c0298e4aa349b7e2-1",
+        "c0298e4aa349b7e2-1",
         "c0298e4aa349b7e2-0",
         "c0298e4aa349b7e2-0",
         "2ad507e5c9a4e05d-0",
-        "2ad507e5c9a4e05d-1",
-        "2ad507e5c9a4e05d-2"
+        "2ad507e5c9a4e05d-1"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 2451.99,
+      "latency_ms": 3233.52,
       "top_score": 0.733
     },
     {
@@ -64,12 +64,12 @@
         "c0298e4aa349b7e2-0",
         "2ad507e5c9a4e05d-1",
         "c0298e4aa349b7e2-1",
-        "2ad507e5c9a4e05d-2"
+        "c0298e4aa349b7e2-1"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 2442.81,
+      "latency_ms": 2939.29,
       "top_score": 0.8442
     },
     {
@@ -84,13 +84,13 @@
         "c0298e4aa349b7e2-0",
         "c0298e4aa349b7e2-0",
         "c0298e4aa349b7e2-1",
-        "2ad507e5c9a4e05d-0",
-        "d2f423c4a3d72454-0"
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-0"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 2392.49,
+      "latency_ms": 3056.26,
       "top_score": 0.7209
     },
     {
@@ -106,12 +106,12 @@
         "d2f423c4a3d72454-2",
         "2ad507e5c9a4e05d-1",
         "c0298e4aa349b7e2-1",
-        "2148d88fa070f9bd-6"
+        "c0298e4aa349b7e2-1"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 2710.75,
+      "latency_ms": 3157.51,
       "top_score": 0.8569
     },
     {
@@ -126,13 +126,13 @@
         "d2f423c4a3d72454-2",
         "d2f423c4a3d72454-0",
         "c0298e4aa349b7e2-1",
-        "2ad507e5c9a4e05d-1",
-        "2148d88fa070f9bd-11"
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-1"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 2337.43,
+      "latency_ms": 2855.11,
       "top_score": 0.7041
     },
     {
@@ -153,7 +153,7 @@
       "recall": 1.0,
       "reciprocal_rank": 0.25,
       "first_match_rank": 4,
-      "latency_ms": 2401.35,
+      "latency_ms": 2755.27,
       "top_score": 0.8218
     },
     {
@@ -174,7 +174,7 @@
       "recall": 1.0,
       "reciprocal_rank": 0.333,
       "first_match_rank": 3,
-      "latency_ms": 2396.11,
+      "latency_ms": 3235.16,
       "top_score": 0.8293
     },
     {
@@ -190,13 +190,13 @@
         "c0298e4aa349b7e2-0",
         "2ad507e5c9a4e05d-0",
         "c0298e4aa349b7e2-1",
-        "2ad507e5c9a4e05d-1",
-        "2ad507e5c9a4e05d-2"
+        "c0298e4aa349b7e2-1",
+        "2ad507e5c9a4e05d-1"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 2596.31,
+      "latency_ms": 2901.68,
       "top_score": 0.7958
     },
     {
@@ -209,16 +209,16 @@
       ],
       "retrieved_chunk_ids": [
         "c0298e4aa349b7e2-1",
+        "c0298e4aa349b7e2-1",
         "2ad507e5c9a4e05d-1",
         "c0298e4aa349b7e2-0",
         "c0298e4aa349b7e2-0",
-        "2ad507e5c9a4e05d-0",
-        "d2f423c4a3d72454-2"
+        "2ad507e5c9a4e05d-0"
       ],
       "recall": 1.0,
       "reciprocal_rank": 1.0,
       "first_match_rank": 1,
-      "latency_ms": 2386.87,
+      "latency_ms": 2811.41,
       "top_score": 0.8439
     }
   ]

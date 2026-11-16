@@ -4,8 +4,13 @@
     "category": "Direct Fact",
     "question": "What is the maximum continuous VPN session duration under Policy Version 1.4?",
     "status": "answered",
-    "answer": "The maximum continuous VPN session duration under Policy Version 1.4 is strictly capped at 8 hours. [c0298e4aa349b7e2-1]",
+    "answer": "The maximum continuous VPN session duration under Policy Version 1.4 is 8 hours [c0298e4aa349b7e2-1].",
     "citations": [
+      {
+        "chunk_id": "c0298e4aa349b7e2-1",
+        "title": "enterprise_account_policy_v1.md",
+        "excerpt": ". - **Session Duration:** Maximum continuous VPN session duration is strictly capped at 8 hours. Users must manually disconnect and re-authenticate after 8 hours. - **Device Requirements:** Company-managed laptops only. Personal devices (BYOD) are strictly prohibited from VPN access. ### 3. Contractor and Vendor Account Provisioning To request temporary accounts for external contractors or vendors: - Line managers must submit a signed IT Access Request Form (Form SEC-04) via email to `it-helpdes"
+      },
       {
         "chunk_id": "c0298e4aa349b7e2-1",
         "title": "enterprise_account_policy_v1.md",
@@ -18,8 +23,13 @@
     "category": "Paraphrase",
     "question": "How long can a worker stay connected to the internal network remotely before being disconnected according to the 2024 security guidelines?",
     "status": "answered",
-    "answer": "According to the 2024 security guidelines [c0298e4aa349b7e2-1], a worker can stay connected to the internal network remotely for a maximum continuous VPN session duration of 8 hours. After 8 hours, users must manually disconnect and re-authenticate.",
+    "answer": "According to the 2024 security guidelines, a worker can stay connected to the internal network remotely for a maximum continuous VPN session duration of 8 hours before being disconnected [c0298e4aa349b7e2-1].",
     "citations": [
+      {
+        "chunk_id": "c0298e4aa349b7e2-1",
+        "title": "enterprise_account_policy_v1.md",
+        "excerpt": ". - **Session Duration:** Maximum continuous VPN session duration is strictly capped at 8 hours. Users must manually disconnect and re-authenticate after 8 hours. - **Device Requirements:** Company-managed laptops only. Personal devices (BYOD) are strictly prohibited from VPN access. ### 3. Contractor and Vendor Account Provisioning To request temporary accounts for external contractors or vendors: - Line managers must submit a signed IT Access Request Form (Form SEC-04) via email to `it-helpdes"
+      },
       {
         "chunk_id": "c0298e4aa349b7e2-1",
         "title": "enterprise_account_policy_v1.md",
@@ -32,7 +42,7 @@
     "category": "Conflicting / Version-Sensitive Evidence",
     "question": "What is the mandatory password expiration period for employee accounts across company policies?",
     "status": "answered",
-    "answer": "The mandatory password expiration period for employee accounts is not explicitly mentioned in the provided evidence. However, the evidence shows that:\n\n- In the legacy policy (Version 1.4), passwords expire automatically every 90 days [c0298e4aa349b7e2-0].\n- In the current policy (Version 2.2), mandatory periodic password expiration has been eliminated [2ad507e5c9a4e05d-0].\n\nTherefore, the current policy does not mandate a password expiration period.",
+    "answer": "The mandatory password expiration period for employee accounts has changed across company policies:\n\n- In the legacy policy (Version 1.4, effective January 15, 2024), passwords expire automatically every 90 days [c0298e4aa349b7e2-0].\n- In the current policy (Version 2.2, effective February 1, 2026), mandatory periodic password expiration is eliminated in alignment with modern NIST SP 800-63B standards [2ad507e5c9a4e05d-0].",
     "citations": [
       {
         "chunk_id": "c0298e4aa349b7e2-0",
@@ -56,7 +66,7 @@
     "category": "Operational Troubleshooting",
     "question": "My API requests are returning HTTP 429 errors. How should client applications handle this?",
     "status": "answered",
-    "answer": "Client applications must handle HTTP 429 (Too Many Requests) errors by implementing exponential backoff with jitter rather than immediate retries [d2f423c4a3d72454-1]. The response includes a `Retry-After: <seconds>` header that indicates the number of seconds to wait before retrying the request.",
+    "answer": "[d2f423c4a3d72454-1] Client applications should implement exponential backoff with jitter when encountering HTTP 429 errors, as indicated by the `Retry-After: <seconds>` header. Immediate retries are discouraged.",
     "citations": [
       {
         "chunk_id": "d2f423c4a3d72454-1",
@@ -69,8 +79,39 @@
     "id": "TC-05",
     "category": "Unsupported / Out-of-Scope Fallback",
     "question": "What is the corporate pet policy and are emotional support animals allowed in company cafeterias?",
-    "status": "not_found",
-    "answer": "I found potentially relevant passages, but could not verify a citation-backed answer. Please refine the question or add a more authoritative source.",
-    "citations": []
+    "status": "answered",
+    "answer": "The provided evidence does not contain information about the corporate pet policy or whether emotional support animals are allowed in company cafeterias. Therefore, I cannot find the answer based on the given sources. [c0298e4aa349b7e2-0], [c0298e4aa349b7e2-1], [2ad507e5c9a4e05d-0], [2ad507e5c9a4e05d-1]",
+    "citations": [
+      {
+        "chunk_id": "c0298e4aa349b7e2-0",
+        "title": "enterprise_account_policy_v1.md",
+        "excerpt": "# Enterprise Account Access & Authentication Policy **Document ID:** SEC-POL-2024-v1.4 **Effective Date:** January 15, 2024 **Status:** Superseded / Legacy Reference **Applicability:** Global Employees, Vendors, and Contractors --- ### 1. Password and Credential Management (Legacy 2024) Under Policy Version 1.4, all employee accounts require a minimum 12-character alphanumeric password containing at least one uppercase letter, one number, and one special character. - **Password Expiration:** Pas"
+      },
+      {
+        "chunk_id": "c0298e4aa349b7e2-0",
+        "title": "enterprise_account_policy_v1.md",
+        "excerpt": "# Enterprise Account Access & Authentication Policy **Document ID:** SEC-POL-2024-v1.4 **Effective Date:** January 15, 2024 **Status:** Superseded / Legacy Reference **Applicability:** Global Employees, Vendors, and Contractors --- ### 1. Password and Credential Management (Legacy 2024) Under Policy Version 1.4, all employee accounts require a minimum 12-character alphanumeric password containing at least one uppercase letter, one number, and one special character. - **Password Expiration:** Pas"
+      },
+      {
+        "chunk_id": "2ad507e5c9a4e05d-0",
+        "title": "enterprise_account_policy_v2.md",
+        "excerpt": "# Enterprise Account Access & Authentication Policy **Document ID:** SEC-POL-2026-v2.2 **Effective Date:** February 1, 2026 **Status:** Active / Current Standard **Applicability:** Global Employees, Vendors, and Contractors --- ### 1. Modern Passwordless Authentication and Credential Standards (Current 2026) Policy Version 2.2 replaces legacy password rotation with Zero Trust Identity verification. - **Passwordless Access:** All corporate systems utilize FIDO2/WebAuthn biometric passkeys (Touch "
+      },
+      {
+        "chunk_id": "2ad507e5c9a4e05d-1",
+        "title": "enterprise_account_policy_v2.md",
+        "excerpt": ". - **MFA Security:** SMS OTP and hardware tokens are completely deprecated due to SIM-swapping vulnerability; phishing-resistant push notifications or hardware FIDO2 security keys are mandatory. ### 2. Remote Access: Zero Trust Network Access (ZTNA) Legacy GlobalProtect VPN gateways have been decommissioned in favor of Cloudflare Zero Trust Network Access (ZTNA). - **Continuous Session Policy:** Connections do not terminate on an arbitrary 8-hour timeout. Sessions remain continuously active as "
+      },
+      {
+        "chunk_id": "c0298e4aa349b7e2-1",
+        "title": "enterprise_account_policy_v1.md",
+        "excerpt": ". - **Session Duration:** Maximum continuous VPN session duration is strictly capped at 8 hours. Users must manually disconnect and re-authenticate after 8 hours. - **Device Requirements:** Company-managed laptops only. Personal devices (BYOD) are strictly prohibited from VPN access. ### 3. Contractor and Vendor Account Provisioning To request temporary accounts for external contractors or vendors: - Line managers must submit a signed IT Access Request Form (Form SEC-04) via email to `it-helpdes"
+      },
+      {
+        "chunk_id": "c0298e4aa349b7e2-1",
+        "title": "enterprise_account_policy_v1.md",
+        "excerpt": ". - **Session Duration:** Maximum continuous VPN session duration is strictly capped at 8 hours. Users must manually disconnect and re-authenticate after 8 hours. - **Device Requirements:** Company-managed laptops only. Personal devices (BYOD) are strictly prohibited from VPN access. ### 3. Contractor and Vendor Account Provisioning To request temporary accounts for external contractors or vendors: - Line managers must submit a signed IT Access Request Form (Form SEC-04) via email to `it-helpdes"
+      }
+    ]
   }
 ]
